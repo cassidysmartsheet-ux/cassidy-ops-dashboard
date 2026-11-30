@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-29T22:58:19+00:00",
+  "generatedAt": "2026-11-30T04:02:30+00:00",
   "source": "Cassidy Smartsheet — Operations Schedule + Silva Billing Queue",
   "asOf": {
-    "today": "2026-11-29",
+    "today": "2026-11-30",
     "mtdStart": "2026-11-01",
     "priorMtdStart": "2026-10-01",
     "priorMtdEnd": "2026-10-31",
-    "thisWeekStart": "2026-11-23"
+    "thisWeekStart": "2026-11-30"
   },
   "kpis": {
     "crewUtilThisWeek": {
-      "scheduledDays": 25,
+      "scheduledDays": 12,
       "availableDays": 30,
-      "pct": 83.3
+      "pct": 40.0
     },
     "tonsMTD": {
-      "value": 38048.0,
+      "value": 39583.0,
       "priorMonth": 66912.0
     },
     "syMTD": {
-      "value": 267800.0,
+      "value": 274653.0,
       "priorMonth": 407215.0
     },
     "slip7d": {
-      "scheduled": 8,
-      "completed": 8
+      "scheduled": 9,
+      "completed": 9
     },
     "holdsMTD": {
       "weather": 0,
@@ -40,13 +40,6 @@
       "crew": "Milling",
       "weeks": [
         {
-          "weekStart": "2026-11-23",
-          "scheduled": 5,
-          "weatherLost": 0,
-          "materialLost": 0,
-          "capacity": 5
-        },
-        {
           "weekStart": "2026-11-30",
           "scheduled": 1,
           "weatherLost": 0,
@@ -55,6 +48,13 @@
         },
         {
           "weekStart": "2026-12-07",
+          "scheduled": 0,
+          "weatherLost": 0,
+          "materialLost": 0,
+          "capacity": 5
+        },
+        {
+          "weekStart": "2026-12-14",
           "scheduled": 0,
           "weatherLost": 0,
           "materialLost": 0,
@@ -66,13 +66,6 @@
       "crew": "Paving",
       "weeks": [
         {
-          "weekStart": "2026-11-23",
-          "scheduled": 6,
-          "weatherLost": 0,
-          "materialLost": 0,
-          "capacity": 5
-        },
-        {
           "weekStart": "2026-11-30",
           "scheduled": 1,
           "weatherLost": 0,
@@ -82,6 +75,13 @@
         {
           "weekStart": "2026-12-07",
           "scheduled": 1,
+          "weatherLost": 0,
+          "materialLost": 0,
+          "capacity": 5
+        },
+        {
+          "weekStart": "2026-12-14",
+          "scheduled": 0,
           "weatherLost": 0,
           "materialLost": 0,
           "capacity": 5
@@ -92,13 +92,6 @@
       "crew": "Crackfill",
       "weeks": [
         {
-          "weekStart": "2026-11-23",
-          "scheduled": 2,
-          "weatherLost": 0,
-          "materialLost": 0,
-          "capacity": 5
-        },
-        {
           "weekStart": "2026-11-30",
           "scheduled": 0,
           "weatherLost": 0,
@@ -111,19 +104,19 @@
           "weatherLost": 0,
           "materialLost": 0,
           "capacity": 5
+        },
+        {
+          "weekStart": "2026-12-14",
+          "scheduled": 0,
+          "weatherLost": 0,
+          "materialLost": 0,
+          "capacity": 5
         }
       ]
     },
     {
       "crew": "Hand",
       "weeks": [
-        {
-          "weekStart": "2026-11-23",
-          "scheduled": 7,
-          "weatherLost": 0,
-          "materialLost": 0,
-          "capacity": 5
-        },
         {
           "weekStart": "2026-11-30",
           "scheduled": 9,
@@ -137,19 +130,19 @@
           "weatherLost": 0,
           "materialLost": 0,
           "capacity": 5
+        },
+        {
+          "weekStart": "2026-12-14",
+          "scheduled": 0,
+          "weatherLost": 0,
+          "materialLost": 0,
+          "capacity": 5
         }
       ]
     },
     {
       "crew": "Reclaim/Grading",
       "weeks": [
-        {
-          "weekStart": "2026-11-23",
-          "scheduled": 5,
-          "weatherLost": 0,
-          "materialLost": 0,
-          "capacity": 5
-        },
         {
           "weekStart": "2026-11-30",
           "scheduled": 1,
@@ -160,6 +153,13 @@
         {
           "weekStart": "2026-12-07",
           "scheduled": 1,
+          "weatherLost": 0,
+          "materialLost": 0,
+          "capacity": 5
+        },
+        {
+          "weekStart": "2026-12-14",
+          "scheduled": 0,
           "weatherLost": 0,
           "materialLost": 0,
           "capacity": 5
@@ -170,13 +170,6 @@
       "crew": "Pulverizing",
       "weeks": [
         {
-          "weekStart": "2026-11-23",
-          "scheduled": 0,
-          "weatherLost": 0,
-          "materialLost": 0,
-          "capacity": 5
-        },
-        {
           "weekStart": "2026-11-30",
           "scheduled": 0,
           "weatherLost": 0,
@@ -185,6 +178,13 @@
         },
         {
           "weekStart": "2026-12-07",
+          "scheduled": 0,
+          "weatherLost": 0,
+          "materialLost": 0,
+          "capacity": 5
+        },
+        {
+          "weekStart": "2026-12-14",
           "scheduled": 0,
           "weatherLost": 0,
           "materialLost": 0,
@@ -196,13 +196,6 @@
       "crew": "Subcontractor",
       "weeks": [
         {
-          "weekStart": "2026-11-23",
-          "scheduled": 0,
-          "weatherLost": 0,
-          "materialLost": 0,
-          "capacity": 5
-        },
-        {
           "weekStart": "2026-11-30",
           "scheduled": 0,
           "weatherLost": 0,
@@ -211,6 +204,13 @@
         },
         {
           "weekStart": "2026-12-07",
+          "scheduled": 0,
+          "weatherLost": 0,
+          "materialLost": 0,
+          "capacity": 5
+        },
+        {
+          "weekStart": "2026-12-14",
           "scheduled": 0,
           "weatherLost": 0,
           "materialLost": 0,
@@ -227,7 +227,7 @@
       "pm": "",
       "city": "haverhill",
       "endDate": "2026-05-25",
-      "varianceDays": 188,
+      "varianceDays": 189,
       "status": "Scheduled"
     },
     {
@@ -237,7 +237,7 @@
       "pm": "",
       "city": "Haverhill",
       "endDate": "2026-06-23",
-      "varianceDays": 159,
+      "varianceDays": 160,
       "status": "Scheduled"
     },
     {
@@ -247,7 +247,7 @@
       "pm": "",
       "city": "Burlington",
       "endDate": "2026-08-21",
-      "varianceDays": 100,
+      "varianceDays": 101,
       "status": "Scheduled"
     },
     {
@@ -257,7 +257,7 @@
       "pm": "",
       "city": "North Andover",
       "endDate": "2026-09-17",
-      "varianceDays": 73,
+      "varianceDays": 74,
       "status": "Scheduled"
     },
     {
@@ -267,7 +267,7 @@
       "pm": "",
       "city": "Sunapee",
       "endDate": "2026-09-18",
-      "varianceDays": 72,
+      "varianceDays": 73,
       "status": "Scheduled"
     },
     {
@@ -277,7 +277,7 @@
       "pm": "",
       "city": "Bellingham",
       "endDate": "2026-09-18",
-      "varianceDays": 72,
+      "varianceDays": 73,
       "status": "Scheduled"
     },
     {
@@ -287,7 +287,7 @@
       "pm": "",
       "city": "N Attleboro",
       "endDate": "2026-11-03",
-      "varianceDays": 26,
+      "varianceDays": 27,
       "status": "Scheduled"
     },
     {
@@ -297,7 +297,7 @@
       "pm": "",
       "city": "Billerica",
       "endDate": "2026-11-19",
-      "varianceDays": 10,
+      "varianceDays": 11,
       "status": "Scheduled"
     },
     {
@@ -307,7 +307,7 @@
       "pm": "",
       "city": "Somerville",
       "endDate": "2026-11-24",
-      "varianceDays": 5,
+      "varianceDays": 6,
       "status": "Scheduled"
     },
     {
@@ -317,16 +317,11 @@
       "pm": "",
       "city": "Boston",
       "endDate": "2026-11-24",
-      "varianceDays": 5,
+      "varianceDays": 6,
       "status": "Scheduled"
     }
   ],
   "tonsWeekly": [
-    {
-      "weekStart": "2026-08-31",
-      "tons": 15821.0,
-      "tonsLY": 0
-    },
     {
       "weekStart": "2026-09-07",
       "tons": 14735.0,
@@ -386,6 +381,11 @@
       "weekStart": "2026-11-23",
       "tons": 2815.0,
       "tonsLY": 0
+    },
+    {
+      "weekStart": "2026-11-30",
+      "tons": 1535.0,
+      "tonsLY": 0
     }
   ],
   "completedNotBilled": [
@@ -398,31 +398,31 @@
           "jobNum": "3002-25",
           "company": "Alexadria Real estate",
           "amount": 0,
-          "ageDays": 6
+          "ageDays": 7
         },
         {
           "jobNum": "4460-26",
           "company": "Comfort Homes- Lussier Properties",
           "amount": 0,
-          "ageDays": 6
+          "ageDays": 7
+        },
+        {
+          "jobNum": "3749-26",
+          "company": "JJ Phelan",
+          "amount": 0,
+          "ageDays": 7
         },
         {
           "jobNum": "3749-26",
           "company": "JJ Phelan",
           "amount": 0,
           "ageDays": 6
-        },
-        {
-          "jobNum": "3749-26",
-          "company": "JJ Phelan",
-          "amount": 0,
-          "ageDays": 5
         },
         {
           "jobNum": "4414-26",
           "company": "Equity Industrial Partners Corp",
           "amount": 0,
-          "ageDays": 5
+          "ageDays": 6
         }
       ]
     },
@@ -435,105 +435,105 @@
           "jobNum": "4167-26",
           "company": "Dartmouthcompany",
           "amount": 0,
-          "ageDays": 13
+          "ageDays": 14
         },
         {
           "jobNum": "4280-26",
           "company": "V12 Investments",
           "amount": 0,
-          "ageDays": 13
+          "ageDays": 14
         },
         {
           "jobNum": "4210-26",
           "company": "Wingate",
           "amount": 0,
-          "ageDays": 13
+          "ageDays": 14
         },
         {
           "jobNum": "4301-26",
           "company": "Ocean State Job Lot",
           "amount": 0,
-          "ageDays": 12
+          "ageDays": 13
         },
         {
           "jobNum": "4453-26",
           "company": "Summit Realty Partners",
           "amount": 0,
-          "ageDays": 12
+          "ageDays": 13
         }
       ]
     },
     {
       "bucket": "15-30 days",
-      "count": 41,
+      "count": 35,
       "amount": 0,
       "jobs": [
         {
-          "jobNum": "4298-26",
-          "company": "Greystar Property Mangement",
+          "jobNum": "4187-26",
+          "company": "Katz Properties Retail",
           "amount": 0,
-          "ageDays": 30
-        },
-        {
-          "jobNum": "3819-26",
-          "company": "Ardent Group",
-          "amount": 0,
-          "ageDays": 30
-        },
-        {
-          "jobNum": "4297-26",
-          "company": "Greystar Property Mangement",
-          "amount": 0,
-          "ageDays": 30
-        },
-        {
-          "jobNum": "3343-25",
-          "company": "CWhite marine",
-          "amount": 0,
-          "ageDays": 30
+          "ageDays": 29
         },
         {
           "jobNum": "4234-26",
           "company": "Ocean State Job Lot",
           "amount": 0,
-          "ageDays": 30
+          "ageDays": 28
+        },
+        {
+          "jobNum": "4282-26",
+          "company": "G and M New England",
+          "amount": 0,
+          "ageDays": 28
+        },
+        {
+          "jobNum": "4357-26",
+          "company": "Eastport - Peabody",
+          "amount": 0,
+          "ageDays": 27
+        },
+        {
+          "jobNum": "4373-26",
+          "company": "JLL - Franklin",
+          "amount": 0,
+          "ageDays": 27
         }
       ]
     },
     {
       "bucket": "30+ days",
-      "count": 417,
+      "count": 423,
       "amount": 3761736,
       "jobs": [
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 332
+          "ageDays": 333
         },
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 332
+          "ageDays": 333
         },
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 332
+          "ageDays": 333
         },
         {
           "jobNum": "3641-26",
           "company": "Evergreen Management Group",
           "amount": 0,
-          "ageDays": 332
+          "ageDays": 333
         },
         {
           "jobNum": "3330-25",
           "company": "PMA - Brickett Hill",
           "amount": 0,
-          "ageDays": 332
+          "ageDays": 333
         }
       ]
     }
