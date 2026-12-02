@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:51:15+00:00",
+  "generatedAt": "2026-12-02T23:47:47+00:00",
   "source": "Cassidy Smartsheet — Operations Schedule + Silva Billing Queue",
   "asOf": {
     "today": "2026-12-02",
@@ -10,21 +10,21 @@
   },
   "kpis": {
     "crewUtilThisWeek": {
-      "scheduledDays": 12,
+      "scheduledDays": 13,
       "availableDays": 30,
-      "pct": 40.0
+      "pct": 43.3
     },
     "tonsMTD": {
-      "value": 0,
-      "priorMonth": 39583.0
+      "value": 12.0,
+      "priorMonth": 39937.0
     },
     "syMTD": {
-      "value": 0,
-      "priorMonth": 274653.0
+      "value": 65.0,
+      "priorMonth": 276427.0
     },
     "slip7d": {
-      "scheduled": 11,
-      "completed": 3
+      "scheduled": 8,
+      "completed": 6
     },
     "holdsMTD": {
       "weather": 0,
@@ -32,7 +32,7 @@
       "total": 0
     },
     "revenueInProgress": {
-      "amount": 2241253
+      "amount": 1942947
     }
   },
   "crewUtilGrid": [
@@ -74,7 +74,7 @@
         },
         {
           "weekStart": "2026-12-07",
-          "scheduled": 1,
+          "scheduled": 0,
           "weatherLost": 0,
           "materialLost": 0,
           "capacity": 5
@@ -119,14 +119,14 @@
       "weeks": [
         {
           "weekStart": "2026-11-30",
-          "scheduled": 9,
+          "scheduled": 10,
           "weatherLost": 0,
           "materialLost": 0,
           "capacity": 5
         },
         {
           "weekStart": "2026-12-07",
-          "scheduled": 6,
+          "scheduled": 5,
           "weatherLost": 0,
           "materialLost": 0,
           "capacity": 5
@@ -152,7 +152,7 @@
         },
         {
           "weekStart": "2026-12-07",
-          "scheduled": 1,
+          "scheduled": 0,
           "weatherLost": 0,
           "materialLost": 0,
           "capacity": 5
@@ -301,16 +301,6 @@
       "status": "Scheduled"
     },
     {
-      "jobNum": "4161-26",
-      "company": "Tufts University",
-      "phase": "Reclaim/Grading",
-      "pm": "",
-      "city": "Somerville",
-      "endDate": "2026-11-24",
-      "varianceDays": 8,
-      "status": "Scheduled"
-    },
-    {
       "jobNum": "FJ-0603-26",
       "company": "Massport",
       "phase": "Hand",
@@ -318,6 +308,16 @@
       "city": "Boston",
       "endDate": "2026-11-24",
       "varianceDays": 8,
+      "status": "Scheduled"
+    },
+    {
+      "jobNum": "FJ-0303-26",
+      "company": "Cassidy Corp",
+      "phase": "Paving",
+      "pm": "",
+      "city": "Haverhill",
+      "endDate": "2026-11-28",
+      "varianceDays": 2,
       "status": "Scheduled"
     }
   ],
@@ -379,19 +379,19 @@
     },
     {
       "weekStart": "2026-11-23",
-      "tons": 2815.0,
+      "tons": 3169.0,
       "tonsLY": 0
     },
     {
       "weekStart": "2026-11-30",
-      "tons": 1535.0,
+      "tons": 1547.0,
       "tonsLY": 0
     }
   ],
   "completedNotBilled": [
     {
       "bucket": "0-7 days",
-      "count": 3,
+      "count": 5,
       "amount": 0,
       "jobs": [
         {
@@ -407,16 +407,28 @@
           "ageDays": 7
         },
         {
+          "jobNum": "4161-26",
+          "company": "Tufts University",
+          "amount": 0,
+          "ageDays": 7
+        },
+        {
           "jobNum": "3481-25",
           "company": "Nellys Construction",
           "amount": 0,
           "ageDays": 2
+        },
+        {
+          "jobNum": "3603-26",
+          "company": "Sun Pharmacy",
+          "amount": 0,
+          "ageDays": 1
         }
       ]
     },
     {
       "bucket": "8-14 days",
-      "count": 18,
+      "count": 19,
       "amount": 0,
       "jobs": [
         {
@@ -533,10 +545,10 @@
     "overdueBalance": 0
   },
   "statusCounts": {
-    "Complete": 445,
-    "Unscheduled": 38,
+    "Complete": 449,
+    "Unscheduled": 40,
     "Cancelled": 4,
-    "": 173,
-    "Scheduled": 60
+    "": 175,
+    "Scheduled": 55
   }
 }
