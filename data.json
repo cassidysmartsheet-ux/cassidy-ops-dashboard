@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T19:01:53+00:00",
+  "generatedAt": "2026-12-06T00:57:00+00:00",
   "source": "Cassidy Smartsheet — Operations Schedule + Silva Billing Queue",
   "asOf": {
-    "today": "2026-12-05",
+    "today": "2026-12-06",
     "mtdStart": "2026-12-01",
     "priorMtdStart": "2026-11-01",
     "priorMtdEnd": "2026-11-30",
@@ -227,7 +227,7 @@
       "pm": "",
       "city": "haverhill",
       "endDate": "2026-05-25",
-      "varianceDays": 194,
+      "varianceDays": 195,
       "status": "Scheduled"
     },
     {
@@ -237,7 +237,7 @@
       "pm": "",
       "city": "Haverhill",
       "endDate": "2026-06-23",
-      "varianceDays": 165,
+      "varianceDays": 166,
       "status": "Scheduled"
     },
     {
@@ -247,7 +247,7 @@
       "pm": "",
       "city": "Burlington",
       "endDate": "2026-08-21",
-      "varianceDays": 106,
+      "varianceDays": 107,
       "status": "Scheduled"
     },
     {
@@ -257,7 +257,7 @@
       "pm": "",
       "city": "North Andover",
       "endDate": "2026-09-17",
-      "varianceDays": 79,
+      "varianceDays": 80,
       "status": "Scheduled"
     },
     {
@@ -267,7 +267,7 @@
       "pm": "",
       "city": "Sunapee",
       "endDate": "2026-09-18",
-      "varianceDays": 78,
+      "varianceDays": 79,
       "status": "Scheduled"
     },
     {
@@ -277,7 +277,7 @@
       "pm": "",
       "city": "Bellingham",
       "endDate": "2026-09-18",
-      "varianceDays": 78,
+      "varianceDays": 79,
       "status": "Scheduled"
     },
     {
@@ -287,7 +287,7 @@
       "pm": "",
       "city": "N Attleboro",
       "endDate": "2026-11-03",
-      "varianceDays": 32,
+      "varianceDays": 33,
       "status": "Scheduled"
     },
     {
@@ -297,7 +297,7 @@
       "pm": "",
       "city": "Billerica",
       "endDate": "2026-11-19",
-      "varianceDays": 16,
+      "varianceDays": 17,
       "status": "Scheduled"
     },
     {
@@ -307,7 +307,7 @@
       "pm": "",
       "city": "Boston",
       "endDate": "2026-11-24",
-      "varianceDays": 11,
+      "varianceDays": 12,
       "status": "Scheduled"
     },
     {
@@ -317,7 +317,7 @@
       "pm": "",
       "city": "Medford",
       "endDate": "2026-11-30",
-      "varianceDays": 5,
+      "varianceDays": 6,
       "status": "Scheduled"
     }
   ],
@@ -398,19 +398,19 @@
           "jobNum": "3481-25",
           "company": "Nellys Construction",
           "amount": 0,
-          "ageDays": 5
+          "ageDays": 6
         },
         {
           "jobNum": "3603-26",
           "company": "Sun Pharmacy",
           "amount": 0,
-          "ageDays": 4
+          "ageDays": 5
         },
         {
           "jobNum": "FJ-0611-26",
           "company": "Cassidy land",
           "amount": 0,
-          "ageDays": 3
+          "ageDays": 4
         }
       ]
     },
@@ -423,66 +423,66 @@
           "jobNum": "3002-25",
           "company": "Alexadria Real estate",
           "amount": 0,
-          "ageDays": 12
+          "ageDays": 13
         },
         {
           "jobNum": "4460-26",
           "company": "Comfort Homes- Lussier Properties",
           "amount": 0,
-          "ageDays": 12
+          "ageDays": 13
+        },
+        {
+          "jobNum": "3749-26",
+          "company": "JJ Phelan",
+          "amount": 0,
+          "ageDays": 13
         },
         {
           "jobNum": "3749-26",
           "company": "JJ Phelan",
           "amount": 0,
           "ageDays": 12
-        },
-        {
-          "jobNum": "3749-26",
-          "company": "JJ Phelan",
-          "amount": 0,
-          "ageDays": 11
         },
         {
           "jobNum": "4414-26",
           "company": "Equity Industrial Partners Corp",
           "amount": 0,
-          "ageDays": 11
+          "ageDays": 12
         }
       ]
     },
     {
       "bucket": "15-30 days",
-      "count": 40,
+      "count": 39,
       "amount": 0,
       "jobs": [
-        {
-          "jobNum": "3842-26",
-          "company": "JLL - Marlborough",
-          "amount": 0,
-          "ageDays": 30
-        },
         {
           "jobNum": "3720-26",
           "company": "Wilder",
           "amount": 0,
-          "ageDays": 29
+          "ageDays": 30
         },
         {
           "jobNum": "4167-26",
           "company": "Dartmouthcompany",
           "amount": 0,
-          "ageDays": 29
+          "ageDays": 30
         },
         {
           "jobNum": "4282-26",
           "company": "G and M New England",
           "amount": 0,
-          "ageDays": 26
+          "ageDays": 27
         },
         {
           "jobNum": "3581-26",
           "company": "Langdon Placer",
+          "amount": 0,
+          "ageDays": 27
+        },
+        {
+          "jobNum": "4282-26",
+          "company": "G and M New England",
           "amount": 0,
           "ageDays": 26
         }
@@ -490,38 +490,38 @@
     },
     {
       "bucket": "30+ days",
-      "count": 436,
+      "count": 437,
       "amount": 3761736,
       "jobs": [
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 338
+          "ageDays": 339
         },
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 338
+          "ageDays": 339
         },
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 338
+          "ageDays": 339
         },
         {
           "jobNum": "3641-26",
           "company": "Evergreen Management Group",
           "amount": 0,
-          "ageDays": 338
+          "ageDays": 339
         },
         {
           "jobNum": "3330-25",
           "company": "PMA - Brickett Hill",
           "amount": 0,
-          "ageDays": 338
+          "ageDays": 339
         }
       ]
     }
