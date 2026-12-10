@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:50:41+00:00",
+  "generatedAt": "2026-12-10T21:54:37+00:00",
   "source": "Cassidy Smartsheet — Operations Schedule + Silva Billing Queue",
   "asOf": {
     "today": "2026-12-10",
@@ -15,16 +15,16 @@
       "pct": 16.7
     },
     "tonsMTD": {
-      "value": 246.0,
+      "value": 586.0,
       "priorMonth": 39937.0
     },
     "syMTD": {
-      "value": 1969.0,
+      "value": 3704.0,
       "priorMonth": 276427.0
     },
     "slip7d": {
-      "scheduled": 7,
-      "completed": 3
+      "scheduled": 5,
+      "completed": 4
     },
     "holdsMTD": {
       "weather": 0,
@@ -32,7 +32,7 @@
       "total": 0
     },
     "revenueInProgress": {
-      "amount": 1571366
+      "amount": 1501300
     }
   },
   "crewUtilGrid": [
@@ -384,14 +384,14 @@
     },
     {
       "weekStart": "2026-12-07",
-      "tons": 0,
+      "tons": 340.0,
       "tonsLY": 0
     }
   ],
   "completedNotBilled": [
     {
       "bucket": "0-7 days",
-      "count": 3,
+      "count": 4,
       "amount": 0,
       "jobs": [
         {
@@ -411,6 +411,12 @@
           "company": "Ej Power",
           "amount": 0,
           "ageDays": 6
+        },
+        {
+          "jobNum": "4075-26",
+          "company": "Mj Cataldo",
+          "amount": 0,
+          "ageDays": 2
         }
       ]
     },
@@ -533,8 +539,8 @@
     "overdueBalance": 0
   },
   "statusCounts": {
-    "Complete": 455,
-    "Scheduled": 50,
+    "Complete": 456,
+    "Scheduled": 49,
     "Cancelled": 4,
     "": 174,
     "Unscheduled": 42
