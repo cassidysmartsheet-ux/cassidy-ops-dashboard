@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T19:56:08+00:00",
+  "generatedAt": "2026-12-13T08:22:00+00:00",
   "source": "Cassidy Smartsheet — Operations Schedule + Silva Billing Queue",
   "asOf": {
-    "today": "2026-12-12",
+    "today": "2026-12-13",
     "mtdStart": "2026-12-01",
     "priorMtdStart": "2026-11-01",
     "priorMtdEnd": "2026-11-30",
@@ -227,7 +227,7 @@
       "pm": "",
       "city": "haverhill",
       "endDate": "2026-05-25",
-      "varianceDays": 201,
+      "varianceDays": 202,
       "status": "Scheduled"
     },
     {
@@ -237,7 +237,7 @@
       "pm": "",
       "city": "Haverhill",
       "endDate": "2026-06-23",
-      "varianceDays": 172,
+      "varianceDays": 173,
       "status": "Scheduled"
     },
     {
@@ -247,7 +247,7 @@
       "pm": "",
       "city": "Burlington",
       "endDate": "2026-08-21",
-      "varianceDays": 113,
+      "varianceDays": 114,
       "status": "Scheduled"
     },
     {
@@ -257,7 +257,7 @@
       "pm": "",
       "city": "North Andover",
       "endDate": "2026-09-17",
-      "varianceDays": 86,
+      "varianceDays": 87,
       "status": "Scheduled"
     },
     {
@@ -267,7 +267,7 @@
       "pm": "",
       "city": "Sunapee",
       "endDate": "2026-09-18",
-      "varianceDays": 85,
+      "varianceDays": 86,
       "status": "Scheduled"
     },
     {
@@ -277,7 +277,7 @@
       "pm": "",
       "city": "Bellingham",
       "endDate": "2026-09-18",
-      "varianceDays": 85,
+      "varianceDays": 86,
       "status": "Scheduled"
     },
     {
@@ -287,7 +287,7 @@
       "pm": "",
       "city": "N Attleboro",
       "endDate": "2026-11-03",
-      "varianceDays": 39,
+      "varianceDays": 40,
       "status": "Scheduled"
     },
     {
@@ -297,7 +297,7 @@
       "pm": "",
       "city": "Billerica",
       "endDate": "2026-11-19",
-      "varianceDays": 23,
+      "varianceDays": 24,
       "status": "Scheduled"
     },
     {
@@ -307,7 +307,7 @@
       "pm": "",
       "city": "Boston",
       "endDate": "2026-11-24",
-      "varianceDays": 18,
+      "varianceDays": 19,
       "status": "Scheduled"
     },
     {
@@ -317,7 +317,7 @@
       "pm": "",
       "city": "saugus",
       "endDate": "2026-12-04",
-      "varianceDays": 8,
+      "varianceDays": 9,
       "status": "Scheduled"
     }
   ],
@@ -398,13 +398,13 @@
           "jobNum": "4075-26",
           "company": "Mj Cataldo",
           "amount": 0,
-          "ageDays": 4
+          "ageDays": 5
         },
         {
           "jobNum": "FJ-0614-26",
           "company": "Massport",
           "amount": 0,
-          "ageDays": 1
+          "ageDays": 2
         }
       ]
     },
@@ -417,66 +417,66 @@
           "jobNum": "3481-25",
           "company": "Nellys Construction",
           "amount": 0,
-          "ageDays": 12
+          "ageDays": 13
         },
         {
           "jobNum": "FJ-0610-26",
           "company": "Cassidy land",
           "amount": 0,
-          "ageDays": 12
+          "ageDays": 13
         },
         {
           "jobNum": "3603-26",
           "company": "Sun Pharmacy",
           "amount": 0,
-          "ageDays": 11
+          "ageDays": 12
         },
         {
           "jobNum": "4455-26",
           "company": "Keypoint Partners",
           "amount": 0,
-          "ageDays": 11
+          "ageDays": 12
         },
         {
           "jobNum": "FJ-0611-26",
           "company": "Cassidy land",
           "amount": 0,
-          "ageDays": 10
+          "ageDays": 11
         }
       ]
     },
     {
       "bucket": "15-30 days",
-      "count": 37,
+      "count": 35,
       "amount": 0,
       "jobs": [
-        {
-          "jobNum": "4317-26",
-          "company": "Equity Industrial Partners Corp",
-          "amount": 0,
-          "ageDays": 30
-        },
-        {
-          "jobNum": "4280-26",
-          "company": "V12 Investments",
-          "amount": 0,
-          "ageDays": 30
-        },
         {
           "jobNum": "4167-26",
           "company": "Dartmouthcompany",
           "amount": 0,
-          "ageDays": 29
+          "ageDays": 30
         },
         {
           "jobNum": "4280-26",
           "company": "V12 Investments",
           "amount": 0,
-          "ageDays": 29
+          "ageDays": 30
         },
         {
           "jobNum": "4301-26",
           "company": "Ocean State Job Lot",
+          "amount": 0,
+          "ageDays": 30
+        },
+        {
+          "jobNum": "3581-26",
+          "company": "Langdon Placer",
+          "amount": 0,
+          "ageDays": 30
+        },
+        {
+          "jobNum": "4280-26",
+          "company": "V12 Investments",
           "amount": 0,
           "ageDays": 29
         }
@@ -484,38 +484,38 @@
     },
     {
       "bucket": "30+ days",
-      "count": 449,
+      "count": 451,
       "amount": 3761736,
       "jobs": [
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 345
+          "ageDays": 346
         },
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 345
+          "ageDays": 346
         },
         {
           "jobNum": "3344-25",
           "company": "Boston Scientific",
           "amount": 0,
-          "ageDays": 345
+          "ageDays": 346
         },
         {
           "jobNum": "3641-26",
           "company": "Evergreen Management Group",
           "amount": 0,
-          "ageDays": 345
+          "ageDays": 346
         },
         {
           "jobNum": "3330-25",
           "company": "PMA - Brickett Hill",
           "amount": 0,
-          "ageDays": 345
+          "ageDays": 346
         }
       ]
     }
