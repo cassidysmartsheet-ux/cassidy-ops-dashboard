@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:50:32+00:00",
+  "generatedAt": "2026-12-16T22:52:16+00:00",
   "source": "Cassidy Smartsheet — Operations Schedule + Silva Billing Queue",
   "asOf": {
     "today": "2026-12-16",
@@ -15,16 +15,16 @@
       "pct": 30.0
     },
     "tonsMTD": {
-      "value": 621.0,
+      "value": 1017.5,
       "priorMonth": 39937.0
     },
     "syMTD": {
-      "value": 3778.0,
+      "value": 5795.0,
       "priorMonth": 276427.0
     },
     "slip7d": {
-      "scheduled": 2,
-      "completed": 5
+      "scheduled": 0,
+      "completed": 7
     },
     "holdsMTD": {
       "weather": 0,
@@ -32,7 +32,7 @@
       "total": 0
     },
     "revenueInProgress": {
-      "amount": 1502456
+      "amount": 1412291
     }
   },
   "crewUtilGrid": [
@@ -384,7 +384,7 @@
     },
     {
       "weekStart": "2026-12-14",
-      "tons": 17.0,
+      "tons": 413.5,
       "tonsLY": 0
     }
   ],
@@ -545,8 +545,8 @@
     "overdueBalance": 0
   },
   "statusCounts": {
-    "Complete": 461,
-    "Scheduled": 48,
+    "Complete": 463,
+    "Scheduled": 46,
     "Cancelled": 4,
     "": 172,
     "Unscheduled": 42
